@@ -32,7 +32,7 @@ cd "${SCRIPT_DIR}"
 pushd .. > /dev/null
   VIRTENV=venv
   if [ ! -d "${VIRTENV}" ]; then
-    virtualenv --system-site-packages "${VIRTENV}"
+    python -m venv "${VIRTENV}"
   fi
 
   source "${VIRTENV}/bin/activate"
