@@ -27,7 +27,7 @@ cd "${SCRIPT_DIR}"
 pushd .. > /dev/null
   VIRTENV=venv
   if [ ! -d "${VIRTENV}" ]; then
-    virtualenv "${VIRTENV}";
+    python -m venv "${VIRTENV}";
     source "${VIRTENV}/bin/activate";
     pip install -r "requirements.txt";
   else
